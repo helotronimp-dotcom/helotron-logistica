@@ -185,6 +185,15 @@ tfoot td { background: #1b2028; font-weight: 700; border-top: 1px solid #30363d;
 
 <div class="meta-lider" id="meta-lider"></div>
 
+<div class="section" id="sec-tarifas" style="display:none">
+  <div class="sec-header">
+    <span>TARIFAS REAIS DO MERCADO LIVRE</span>
+    <small id="sub-tarifas"></small>
+  </div>
+  <div class="overflow-x"><table id="tbl-tarifas"></table></div>
+  <p class="nota-full" id="nota-tarifas"></p>
+</div>
+
 <div class="section">
   <div class="sec-header">
     <span>ESTOQUE NO FULL</span>
@@ -297,6 +306,11 @@ const JANELA_DIAS = 60;
 let LINHAS = [], NOTAS = [], META = {};
 let GIRO_FULL = {};
 let PROD = [];
+/* totais das faturas do Mercado Livre, por mes, vindos do dados.json.
+   Sao o numero REAL cobrado — diferente da comissao e do frete que o painel
+   modela por produto. Servem para mostrar quanto sobra depois das tarifas que
+   nao pertencem a nenhuma venda isolada, como publicidade. */
+let TARIFAS_ML = {}, CUSTO_SKU = {};
 const PER = {de: '', ate: ''};
 
 /* a nota entra no periodo quando a data dela cai no intervalo; campo vazio
@@ -425,6 +439,72 @@ function renderMetaLider() {
    das notas que o proprio ML emite a partir do estoque no Full (serie 2, 5106/6106).
    Nao entram aqui as transferencias que o ML faz entre os CDs dele: naquelas a
    mercadoria ja estava no Full, so mudou de galpao. */
+/* ================= TARIFAS REAIS DO ML ================= */
+/* Compara o lucro que o painel estima (comissao e frete modelados por produto)
+   com o que sobra depois da fatura real do Mercado Livre. A diferenca e quase
+   toda publicidade, que nao e custo de uma venda e por isso nao entra no lucro
+   por produto — mas sai do caixa do mesmo jeito. */
+function renderTarifas() {
+  const meses = Object.keys(TARIFAS_ML).sort();
+  if (!meses.length) return;
+  document.getElementById('sec-tarifas').style.display = '';
+
+  const linhas = meses.map(m => {
+    let fat = 0, custo = 0, modelado = 0;
+    NOTAS.forEach(n => {
+      if (n.status !== 'valida' || !String(n.data).startsWith(m)) return;
+      modelado += n.lucroNota;
+      n.itens.forEach(i => {
+        fat += i.vTotal;
+        custo += (CUSTO_SKU[i.sku] || 0) * i.qtd;
+      });
+    });
+    const t = TARIFAS_ML[m];
+    const das = fat * ALIQUOTA_SIMPLES;
+    const real = fat - t.total - custo - das;
+    return {m, fat, custo, das, t, real, operacional: real + t.publicidade, modelado};
+  });
+
+  const mesBR = m => {
+    const nomes = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun',
+                   'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+    const [a, b] = m.split('-');
+    return nomes[+b - 1] + '/' + a;
+  };
+  const sinal = v => `<span class="${v >= 0 ? 'pos' : 'neg'}">${BRL(v)}</span>`;
+
+  document.getElementById('tbl-tarifas').innerHTML = `
+    <thead><tr>
+      <th>Mes</th><th>Faturamento</th><th>Tarifas do ML</th><th>% do faturamento</th>
+      <th>Publicidade</th><th>Lucro operacional</th><th>Lucro depois de tudo</th>
+      <th>Lucro estimado no painel</th>
+    </tr></thead>
+    <tbody>${linhas.map(l => `
+      <tr>
+        <td><b>${esc(mesBR(l.m))}</b><span class="sku">fatura fecha ${esc(l.t.fechamento)}</span></td>
+        <td>${BRL(l.fat)}</td>
+        <td>${BRL(l.t.total)}</td>
+        <td>${PCT(l.t.total / l.fat)}</td>
+        <td class="mut">${BRL(l.t.publicidade)}</td>
+        <td>${sinal(l.operacional)}<span class="sku">${PCT(l.operacional / l.fat)}</span></td>
+        <td>${sinal(l.real)}<span class="sku">${PCT(l.real / l.fat)}</span></td>
+        <td class="mut">${BRL(l.modelado)}<span class="sku">${PCT(l.modelado / l.fat)}</span></td>
+      </tr>`).join('')}</tbody>`;
+
+  const ult = linhas[linhas.length - 1];
+  document.getElementById('sub-tarifas').textContent =
+    `${linhas.length} mes(es) conciliados · ultimo: ${mesBR(ult.m)}, fatura ${ult.t.status}`;
+
+  const gap = ult.modelado - ult.real;
+  document.getElementById('nota-tarifas').innerHTML =
+    `<b>Lucro operacional</b> e o que sobra depois das tarifas de venda, frete e armazenagem,
+     do custo nacionalizado e do DAS. <b>Lucro depois de tudo</b> desconta tambem a publicidade,
+     que nao pertence a nenhuma venda isolada mas sai do caixa.
+     Em ${esc(mesBR(ult.m))} o painel estimou ${BRL(ult.modelado)} e o real foi ${BRL(ult.real)} —
+     diferenca de <b>${BRL(gap)}</b>, sendo ${BRL(ult.t.publicidade)} de publicidade.
+     ${esc(ult.t.obs || '')}`;
+}
+
 function renderFull(vis) {
   /* Enviado  = remessas nossas ao Full (CFOP 5949/6949, status "remessa").
      Vendido  = notas que o proprio ML emite a partir do estoque de la.
@@ -751,6 +831,9 @@ async function init() {
      A meta do MercadoLider nao entra nisso: ela tem janela propria de 60 dias,
      definida pelo Mercado Livre.                                             */
   PROD = prod.produtos || [];
+  TARIFAS_ML = (prod.meta || {}).tarifas_ml || {};
+  PROD.forEach(p => { if (p.sku) CUSTO_SKU[p.sku] = p.custo_nac || 0; });
+  renderTarifas();
 
   window.aplicarPeriodo = function () {
     const vis = NOTAS.filter(dentroDoPeriodo);
