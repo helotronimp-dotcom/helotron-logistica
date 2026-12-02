@@ -16,7 +16,38 @@
     "aliquota_fonte": "efetiva de setembro/2026 (DAS R$ 359,95 / receita R$ 11.762,79) - Anexo II com ICMS isento no PR",
     "saldo_atualizado_em": "2026-12-02",
     "tarifas_atualizadas_em": "2026-12-02",
-    "tarifas_fonte": "Relatorio_Faturamento_MercadoLivre_Nov2026.xlsx"
+    "tarifas_fonte": "Relatorio_Faturamento_MercadoLivre_Nov2026.xlsx",
+    "tarifas_ml": {
+      "2026-10": {
+        "total": 9110.82,
+        "venda": 1947.83,
+        "envios": 3658.57,
+        "envios_full": 295.66,
+        "publicidade": 2814.68,
+        "parcelamento": 336.68,
+        "outros": 250.0,
+        "cancelamentos": -192.6,
+        "fechamento": "29/10/2026",
+        "vencimento": "04/11/2026",
+        "status": "paga",
+        "obs": "outros = tarifa de reputacao (garantia do Programa Decola)"
+      },
+      "2026-11": {
+        "total": 13106.46,
+        "venda": 3227.92,
+        "envios": 5579.67,
+        "envios_full": 915.86,
+        "publicidade": 3160.16,
+        "parcelamento": 418.0,
+        "outros": 30.0,
+        "cancelamentos": -225.15,
+        "fechamento": "29/11/2026",
+        "vencimento": "07/12/2026",
+        "status": "paga",
+        "obs": "outros = tarifa da Minha pagina"
+      }
+    },
+    "tarifas_ml_fonte": "faturas do painel do ML, conciliadas em contabilidade/mensal/AAAA-MM/05_MARKETPLACES"
   },
   "container": {
     "referencia": "ST260001",
