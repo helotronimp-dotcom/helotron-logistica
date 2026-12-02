@@ -14,7 +14,7 @@
     "ml_fonte": "Metrify — tela Margem prospectiva de cada anuncio",
     "aliquota_simples": 0.0306,
     "aliquota_fonte": "efetiva de setembro/2026 (DAS R$ 359,95 / receita R$ 11.762,79) - Anexo II com ICMS isento no PR",
-    "saldo_atualizado_em": "2026-11-06"
+    "saldo_atualizado_em": "2026-12-02"
   },
   "container": {
     "referencia": "ST260001",
@@ -125,12 +125,13 @@
       "comissao_real": 0.1112,
       "lucro_real": -3.9,
       "fonte_numeros": "painel ML 28/10/2026 (coluna Voce recebe)",
-      "saldo_full": 37,
+      "saldo_full": 54,
       "saldo_transito": 0,
-      "saldo_deposito": 2389,
-      "saldo_total": 2426,
-      "saldo_data": "2026-11-06",
-      "saldo_fonte": "Full: relatorio Estoque geral do ML (Estoque_Full_ML_2026-11-06.xlsx). Deposito: dados.json qtd menos remessas e vendas serie 1 do vendas.json (06/11/2026)."
+      "saldo_deposito": 2365,
+      "saldo_total": 2419,
+      "saldo_data": "2026-12-02",
+      "saldo_fonte": "Full: relatorio Estoque geral do ML (Estoque_Full_ML_2026-12-02.xlsx). Deposito: dados.json qtd menos remessas e vendas serie 1 do vendas.json (02/12/2026).",
+      "saldo_full_parado": 30
     },
     {
       "nome": "Fatiador Rotativo de Legumes",
@@ -217,12 +218,13 @@
       "comissao_real": 0.115,
       "lucro_real": 26.83,
       "fonte_numeros": "painel ML 28/10/2026 (coluna Voce recebe)",
-      "saldo_full": 56,
+      "saldo_full": 116,
       "saldo_transito": 0,
-      "saldo_deposito": 1559,
-      "saldo_total": 1615,
-      "saldo_data": "2026-11-06",
-      "saldo_fonte": "Full: relatorio Estoque geral do ML (Estoque_Full_ML_2026-11-06.xlsx). Deposito: dados.json qtd menos remessas e vendas serie 1 do vendas.json (06/11/2026)."
+      "saldo_deposito": 1498,
+      "saldo_total": 1614,
+      "saldo_data": "2026-12-02",
+      "saldo_fonte": "Full: relatorio Estoque geral do ML (Estoque_Full_ML_2026-12-02.xlsx). Deposito: dados.json qtd menos remessas e vendas serie 1 do vendas.json (02/12/2026).",
+      "saldo_full_parado": 116
     },
     {
       "nome": "Kit 7 Potes Hermeticos",
@@ -311,12 +313,13 @@
       "comissao_real": 0.1581,
       "lucro_real": 12.89,
       "fonte_numeros": "Metrify 13/09/2026",
-      "saldo_full": 0,
+      "saldo_full": 158,
       "saldo_transito": 0,
-      "saldo_deposito": 416,
-      "saldo_total": 416,
-      "saldo_data": "2026-11-06",
-      "saldo_fonte": "Full: relatorio Estoque geral do ML (Estoque_Full_ML_2026-11-06.xlsx). Deposito: dados.json qtd menos remessas e vendas serie 1 do vendas.json (06/11/2026)."
+      "saldo_deposito": 254,
+      "saldo_total": 412,
+      "saldo_data": "2026-12-02",
+      "saldo_fonte": "Full: relatorio Estoque geral do ML (Estoque_Full_ML_2026-12-02.xlsx). Deposito: dados.json qtd menos remessas e vendas serie 1 do vendas.json (02/12/2026).",
+      "saldo_full_parado": 0
     },
     {
       "nome": "Conjunto Potes Organizadores",
@@ -403,12 +406,13 @@
       "comissao_real": 0.1149,
       "lucro_real": 12.08,
       "fonte_numeros": "painel ML 28/10/2026 (coluna Voce recebe)",
-      "saldo_full": 3,
-      "saldo_transito": 200,
-      "saldo_deposito": 639,
-      "saldo_total": 842,
-      "saldo_data": "2026-11-06",
-      "saldo_fonte": "Full: relatorio Estoque geral do ML (Estoque_Full_ML_2026-11-06.xlsx). Deposito: dados.json qtd menos remessas e vendas serie 1 do vendas.json (06/11/2026)."
+      "saldo_full": 370,
+      "saldo_transito": 0,
+      "saldo_deposito": 431,
+      "saldo_total": 801,
+      "saldo_data": "2026-12-02",
+      "saldo_fonte": "Full: relatorio Estoque geral do ML (Estoque_Full_ML_2026-12-02.xlsx). Deposito: dados.json qtd menos remessas e vendas serie 1 do vendas.json (02/12/2026).",
+      "saldo_full_parado": 0
     },
     {
       "nome": "Tapete de Silicone para Cozinha",
@@ -499,12 +503,13 @@
       "comissao_real": 0.115,
       "lucro_real": -2.44,
       "fonte_numeros": "painel ML 28/10/2026 (coluna Voce recebe)",
-      "saldo_full": 195,
+      "saldo_full": 189,
       "saldo_transito": 0,
       "saldo_deposito": 337,
-      "saldo_total": 532,
-      "saldo_data": "2026-11-06",
-      "saldo_fonte": "Full: relatorio Estoque geral do ML (Estoque_Full_ML_2026-11-06.xlsx). Deposito: dados.json qtd menos remessas e vendas serie 1 do vendas.json (06/11/2026)."
+      "saldo_total": 526,
+      "saldo_data": "2026-12-02",
+      "saldo_fonte": "Full: relatorio Estoque geral do ML (Estoque_Full_ML_2026-12-02.xlsx). Deposito: dados.json qtd menos remessas e vendas serie 1 do vendas.json (02/12/2026).",
+      "saldo_full_parado": 183
     },
     {
       "nome": "Spray de Oleo Cozinha",
@@ -591,12 +596,13 @@
       "comissao_real": 0.0843,
       "lucro_real": 4.06,
       "fonte_numeros": "painel ML 28/10/2026 (coluna Voce recebe)",
-      "saldo_full": 32,
-      "saldo_transito": 300,
-      "saldo_deposito": 2362,
-      "saldo_total": 2694,
-      "saldo_data": "2026-11-06",
-      "saldo_fonte": "Full: relatorio Estoque geral do ML (Estoque_Full_ML_2026-11-06.xlsx). Deposito: dados.json qtd menos remessas e vendas serie 1 do vendas.json (06/11/2026)."
+      "saldo_full": 379,
+      "saldo_transito": 0,
+      "saldo_deposito": 2038,
+      "saldo_total": 2417,
+      "saldo_data": "2026-12-02",
+      "saldo_fonte": "Full: relatorio Estoque geral do ML (Estoque_Full_ML_2026-12-02.xlsx). Deposito: dados.json qtd menos remessas e vendas serie 1 do vendas.json (02/12/2026).",
+      "saldo_full_parado": 0
     },
     {
       "nome": "Luminaria Solar Flamingo 2 un.",
@@ -683,12 +689,13 @@
       "comissao_real": 0.115,
       "lucro_real": 26.71,
       "fonte_numeros": "painel ML 28/10/2026 (coluna Voce recebe)",
-      "saldo_full": 11,
-      "saldo_transito": 72,
-      "saldo_deposito": 326,
-      "saldo_total": 409,
-      "saldo_data": "2026-11-06",
-      "saldo_fonte": "Full: relatorio Estoque geral do ML (Estoque_Full_ML_2026-11-06.xlsx). Deposito: dados.json qtd menos remessas e vendas serie 1 do vendas.json (06/11/2026)."
+      "saldo_full": 70,
+      "saldo_transito": 0,
+      "saldo_deposito": 274,
+      "saldo_total": 344,
+      "saldo_data": "2026-12-02",
+      "saldo_fonte": "Full: relatorio Estoque geral do ML (Estoque_Full_ML_2026-12-02.xlsx). Deposito: dados.json qtd menos remessas e vendas serie 1 do vendas.json (02/12/2026).",
+      "saldo_full_parado": 0
     },
     {
       "nome": "Luminaria Solar Flamingo 3 un.",
@@ -787,12 +794,13 @@
       "comissao_real": 0.1318,
       "lucro_real": 18.84,
       "fonte_numeros": "painel ML 28/10/2026 (coluna Voce recebe)",
-      "saldo_full": 11,
-      "saldo_transito": 72,
-      "saldo_deposito": 591,
-      "saldo_total": 674,
-      "saldo_data": "2026-11-06",
-      "saldo_fonte": "Full: relatorio Estoque geral do ML (Estoque_Full_ML_2026-11-06.xlsx). Deposito: dados.json qtd menos remessas e vendas serie 1 do vendas.json (06/11/2026)."
+      "saldo_full": 61,
+      "saldo_transito": 0,
+      "saldo_deposito": 555,
+      "saldo_total": 616,
+      "saldo_data": "2026-12-02",
+      "saldo_fonte": "Full: relatorio Estoque geral do ML (Estoque_Full_ML_2026-12-02.xlsx). Deposito: dados.json qtd menos remessas e vendas serie 1 do vendas.json (02/12/2026).",
+      "saldo_full_parado": 0
     },
     {
       "nome": "Luminaria Solar Hortensia 3 Hastes",
@@ -879,12 +887,13 @@
       "comissao_real": 0.115,
       "lucro_real": 3.39,
       "fonte_numeros": "painel ML 28/10/2026 (coluna Voce recebe)",
-      "saldo_full": 85,
+      "saldo_full": 139,
       "saldo_transito": 0,
-      "saldo_deposito": 897,
-      "saldo_total": 982,
-      "saldo_data": "2026-11-06",
-      "saldo_fonte": "Full: relatorio Estoque geral do ML (Estoque_Full_ML_2026-11-06.xlsx). Deposito: dados.json qtd menos remessas e vendas serie 1 do vendas.json (06/11/2026)."
+      "saldo_deposito": 749,
+      "saldo_total": 888,
+      "saldo_data": "2026-12-02",
+      "saldo_fonte": "Full: relatorio Estoque geral do ML (Estoque_Full_ML_2026-12-02.xlsx). Deposito: dados.json qtd menos remessas e vendas serie 1 do vendas.json (02/12/2026).",
+      "saldo_full_parado": 9
     },
     {
       "nome": "Luminaria Solar Hortensia PVC",
@@ -971,12 +980,13 @@
       "comissao_real": 0.1075,
       "lucro_real": 26.72,
       "fonte_numeros": "painel ML 28/10/2026 (coluna Voce recebe)",
-      "saldo_full": 44,
+      "saldo_full": 83,
       "saldo_transito": 0,
-      "saldo_deposito": 133,
-      "saldo_total": 177,
-      "saldo_data": "2026-11-06",
-      "saldo_fonte": "Full: relatorio Estoque geral do ML (Estoque_Full_ML_2026-11-06.xlsx). Deposito: dados.json qtd menos remessas e vendas serie 1 do vendas.json (06/11/2026)."
+      "saldo_deposito": 93,
+      "saldo_total": 176,
+      "saldo_data": "2026-12-02",
+      "saldo_fonte": "Full: relatorio Estoque geral do ML (Estoque_Full_ML_2026-12-02.xlsx). Deposito: dados.json qtd menos remessas e vendas serie 1 do vendas.json (02/12/2026).",
+      "saldo_full_parado": 39
     },
     {
       "nome": "Luminaria Solar Hortensia Ferro",
@@ -1064,12 +1074,13 @@
       "comissao_real": 0.115,
       "lucro_real": 9.79,
       "fonte_numeros": "painel ML 28/10/2026 (coluna Voce recebe)",
-      "saldo_full": 26,
+      "saldo_full": 83,
       "saldo_transito": 0,
-      "saldo_deposito": 185,
-      "saldo_total": 211,
-      "saldo_data": "2026-11-06",
-      "saldo_fonte": "Full: relatorio Estoque geral do ML (Estoque_Full_ML_2026-11-06.xlsx). Deposito: dados.json qtd menos remessas e vendas serie 1 do vendas.json (06/11/2026)."
+      "saldo_deposito": 125,
+      "saldo_total": 208,
+      "saldo_data": "2026-12-02",
+      "saldo_fonte": "Full: relatorio Estoque geral do ML (Estoque_Full_ML_2026-12-02.xlsx). Deposito: dados.json qtd menos remessas e vendas serie 1 do vendas.json (02/12/2026).",
+      "saldo_full_parado": 23
     },
     {
       "nome": "Cortador de Legumes Manual",
@@ -1107,8 +1118,9 @@
       "saldo_transito": 0,
       "saldo_deposito": 4697,
       "saldo_total": 4795,
-      "saldo_data": "2026-11-06",
-      "saldo_fonte": "Full: relatorio Estoque geral do ML (Estoque_Full_ML_2026-11-06.xlsx). Deposito: dados.json qtd menos remessas e vendas serie 1 do vendas.json (06/11/2026)."
+      "saldo_data": "2026-12-02",
+      "saldo_fonte": "Full: relatorio Estoque geral do ML (Estoque_Full_ML_2026-12-02.xlsx). Deposito: dados.json qtd menos remessas e vendas serie 1 do vendas.json (02/12/2026).",
+      "saldo_full_parado": 97
     }
   ]
 }
